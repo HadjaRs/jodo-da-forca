@@ -1,0 +1,4 @@
+# Executáveis gerados no Windows
+*.exe
+*.o
+*.out
